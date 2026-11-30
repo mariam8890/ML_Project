@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "daisy",
+    "dandelion",
+    "rose",
+    "sunflower",
+    "tulip"
+  ],
+  "img_size": [
+    128,
+    128
+  ],
+  "seed": 42,
+  "feature_dim": 7014,
+  "n_train": 9063,
+  "n_val": 648,
+  "n_test": 648
+}
