@@ -1,0 +1,14 @@
+# Python / Virtual Environment / IDE
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw dataset, downloaded archives & large intermediate arrays (>100 MB GitHub limit)
+flowers_data/
+*.zip
+processed_part_b_v3/arrays.npz
+
+# Local archive of moved duplicates and old experiments
+_archive_unused/
