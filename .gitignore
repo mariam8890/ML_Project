@@ -1,14 +1,27 @@
 # Python / Virtual Environment / IDE
 .venv/
+venv/
+env/
 .vscode/
 __pycache__/
 *.py[cod]
+*.egg-info/
 .ipynb_checkpoints/
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
 
 # Raw dataset, downloaded archives & large intermediate arrays (>100 MB GitHub limit)
 flowers_data/
 *.zip
 processed_part_b_v3/arrays.npz
+part_b_images/processed_part_b_v3/arrays.npz
+
+# Generated intermediate outputs
+cleaned_sms_spam.csv
+part_c_text/data/cleaned_sms_spam.csv
 
 # Local archive of moved duplicates and old experiments
 _archive_unused/
